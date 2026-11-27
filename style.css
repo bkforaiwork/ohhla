@@ -1,0 +1,15 @@
+body { margin: 0; background: #FAF8F6; color: #1F1B1C; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.7; }
+main { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { font-family: Georgia, serif; font-weight: 400; font-size: 30px; margin: 8px 0; }
+h2 { font-size: 18px; font-weight: 500; margin-top: 28px; }
+h3 { font-size: 16px; font-weight: 500; }
+a { color: #B86B7C; }
+.muted { color: #8A8285; font-size: 14px; }
+.lang { text-align: right; font-size: 14px; }
+.icon { width: 88px; height: 88px; border-radius: 20px; }
+hr { border: 0; border-top: 1px solid #ECE7E5; margin: 40px 0; }
+@media (prefers-color-scheme: dark) {
+  body { background: #121011; color: #F2EEEF; }
+  a { color: #D9919F; }
+  hr { border-top-color: #2C2729; }
+}
